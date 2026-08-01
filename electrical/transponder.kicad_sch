@@ -1,13 +1,13 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "b04dcb53-dea8-4ddf-ac57-9c03b3d0bd59")
 	(paper "USLetter" portrait)
 	(title_block
 		(title "Transponder")
-		(date "2025-11-19")
-		(rev "1.2.8")
+		(date "2026-08-01")
+		(rev "2.0")
 		(company "N78HR")
 	)
 	(lib_symbols
@@ -18,8 +18,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at -5.08 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -29,6 +33,8 @@
 			)
 			(property "Value" "USB_B"
 				(at -5.08 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -38,47 +44,57 @@
 			)
 			(property "Footprint" ""
 				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "USB Type B connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector USB"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "USB*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "USB_B_0_1"
@@ -244,42 +260,6 @@
 				)
 			)
 			(symbol "USB_B_1_1"
-				(pin passive line
-					(at -2.54 -10.16 90)
-					(length 2.54)
-					(name "Shield"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_out line
 					(at 7.62 5.08 180)
 					(length 2.54)
@@ -291,24 +271,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -334,6 +296,60 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "Shield"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -348,8 +364,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "AE"
 				(at -1.905 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -359,6 +379,8 @@
 			)
 			(property "Value" "Antenna"
 				(at -1.905 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -368,38 +390,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Antenna"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "antenna"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Antenna_0_1"
@@ -454,8 +484,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "CONFIG"
 				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -464,6 +498,8 @@
 			)
 			(property "Value" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -472,29 +508,35 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Garmin_Config_1_1"
@@ -507,24 +549,6 @@
 					)
 					(fill
 						(type background)
-					)
-				)
-				(pin power_in line
-					(at 10.16 -1.27 180)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "RED"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 				(pin passive line
@@ -545,17 +569,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 10.16 -6.35 180)
+				(pin power_in line
+					(at 10.16 -1.27 180)
 					(length 5.08)
-					(name "DATA"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "YLW"
+					(number "RED"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -581,6 +605,24 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 10.16 -6.35 180)
+					(length 5.08)
+					(name "DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "YLW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -588,8 +630,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "GSB"
 				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -598,6 +644,8 @@
 			)
 			(property "Value" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -606,29 +654,35 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Garmin_GSB15_1_1"
@@ -663,6 +717,24 @@
 						(justify right)
 					)
 				)
+				(pin passive line
+					(at 25.4 -20.32 180)
+					(length 2.54)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin power_in line
 					(at 25.4 -2.54 180)
 					(length 2.54)
@@ -674,60 +746,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 -5.08 180)
-					(length 2.54)
-					(name "POWER_GROUND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 25.4 -7.62 180)
-					(length 2.54)
-					(name "BACKLIGHT_ENABLE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 25.4 -11.43 180)
-					(length 2.54)
-					(name "USB_DP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -753,6 +771,24 @@
 						)
 					)
 				)
+				(pin bidirectional line
+					(at 25.4 -11.43 180)
+					(length 2.54)
+					(name "USB_DP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
 					(at 25.4 -16.51 180)
 					(length 2.54)
@@ -771,17 +807,35 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 25.4 -20.32 180)
+				(pin input line
+					(at 25.4 -7.62 180)
 					(length 2.54)
-					(name "SHIELD"
+					(name "BACKLIGHT_ENABLE"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number ""
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -5.08 180)
+					(length 2.54)
+					(name "POWER_GROUND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -796,8 +850,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "GTX"
 				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -806,6 +864,8 @@
 			)
 			(property "Value" ""
 				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -814,29 +874,35 @@
 			)
 			(property "Footprint" ""
 				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Garmin_GTX45R_1_1"
@@ -907,35 +973,17 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 38.1 -33.02 180)
+				(pin output line
+					(at 38.1 -40.64 180)
 					(length 3.81)
-					(name "CONFIG_MODULE_PWR"
+					(name "CONFIG_MODULE_CLK"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 38.1 -35.56 180)
-					(length 3.81)
-					(name "CONFIG_MODULE_GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -961,125 +1009,17 @@
 						)
 					)
 				)
-				(pin output line
-					(at 38.1 -40.64 180)
+				(pin passive line
+					(at 38.1 -35.56 180)
 					(length 3.81)
-					(name "CONFIG_MODULE_CLK"
+					(name "CONFIG_MODULE_GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 44.45 -5.08 180)
-					(length 10.16)
-					(name "AIRCRAFT_POWER_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 44.45 -7.62 180)
-					(length 10.16)
-					(name "AIRCRAFT_POWER_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 44.45 -10.16 180)
-					(length 10.16)
-					(name "AIRCRAFT_POWER_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 44.45 -12.7 180)
-					(length 10.16)
-					(name "AIRCRAFT_POWER_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 44.45 -15.24 180)
-					(length 10.16)
-					(name "AIRCRAFT_GROUND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 44.45 -17.78 180)
-					(length 10.16)
-					(name "AIRCRAFT_GROUND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_41"
+					(number "23"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1088,34 +1028,16 @@
 					)
 				)
 				(pin power_out line
-					(at 44.45 -20.32 180)
-					(length 10.16)
-					(name "SWITCHED_POWER_OUT"
+					(at 38.1 -33.02 180)
+					(length 3.81)
+					(name "CONFIG_MODULE_PWR"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -22.86 180)
-					(length 10.16)
-					(name "GPS_KEEP_ALIVE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_60"
+					(number "43"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1124,16 +1046,34 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -26.67 180)
+					(at 44.45 -224.79 180)
 					(length 10.16)
-					(name "POWER_CONTROL"
+					(name "XPDR_ANT"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_38"
+					(number "ANT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 44.45 -124.46 180)
+					(length 10.16)
+					(name "USB_DATA_HI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1142,16 +1082,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -29.21 180)
+					(at 44.45 -142.24 180)
 					(length 10.16)
-					(name "POWER_CONFIG"
+					(name "TEMP_PROBE_IN"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_59"
+					(number "P3251_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1159,107 +1099,17 @@
 						)
 					)
 				)
-				(pin input line
-					(at 44.45 -44.45 180)
+				(pin output line
+					(at 44.45 -177.8 180)
 					(length 10.16)
-					(name "LIGHTING_BUS_HI"
+					(name "TIME_MARK_A"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 44.45 -46.99 180)
-					(length 10.16)
-					(name "LIGHTING_BUS_LO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -50.8 180)
-					(length 10.16)
-					(name "ARINC_429_IN_1A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -53.34 180)
-					(length 10.16)
-					(name "ARINC_429_IN_1B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -55.88 180)
-					(length 10.16)
-					(name "ARINC_429_IN_2A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -58.42 180)
-					(length 10.16)
-					(name "ARINC_429_IN_2B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_49"
+					(number "P3251_4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1304,52 +1154,16 @@
 					)
 				)
 				(pin output line
-					(at 44.45 -68.58 180)
+					(at 44.45 -86.36 180)
 					(length 10.16)
-					(name "RS-232_OUT_1"
+					(name "RS-232_OUT_3"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -71.12 180)
-					(length 10.16)
-					(name "RS-232_IN_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 44.45 -73.66 180)
-					(length 10.16)
-					(name "RS-232_GND_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_52"
+					(number "P3251_7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1375,53 +1189,17 @@
 						)
 					)
 				)
-				(pin input line
-					(at 44.45 -80.01 180)
-					(length 10.16)
-					(name "RS-232_IN_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 44.45 -82.55 180)
-					(length 10.16)
-					(name "RS-232_GND_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin output line
-					(at 44.45 -86.36 180)
+					(at 44.45 -68.58 180)
 					(length 10.16)
-					(name "RS-232_OUT_3"
+					(name "RS-232_OUT_1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_7"
+					(number "P3251_9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1430,16 +1208,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -88.9 180)
+					(at 44.45 -148.59 180)
 					(length 10.16)
-					(name "RS-232_IN_3"
+					(name "ALTITUDE_A1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_29"
+					(number "P3251_10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1447,17 +1225,71 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 44.45 -91.44 180)
+				(pin input line
+					(at 44.45 -156.21 180)
 					(length 10.16)
-					(name "RS-232_GND_3"
+					(name "ALTITUDE_B1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_50"
+					(number "P3251_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -163.83 180)
+					(length 10.16)
+					(name "ALTITUDE_C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 44.45 -118.11 180)
+					(length 10.16)
+					(name "DISCRETE_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -171.45 180)
+					(length 10.16)
+					(name "ALTITUDE_D4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1476,6 +1308,60 @@
 						)
 					)
 					(number "P3251_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 44.45 -120.65 180)
+					(length 10.16)
+					(name "DISCRETE_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 44.45 -113.03 180)
+					(length 10.16)
+					(name "DISCRETE_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 44.45 -115.57 180)
+					(length 10.16)
+					(name "DISCRETE_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1520,6 +1406,240 @@
 					)
 				)
 				(pin input line
+					(at 44.45 -44.45 180)
+					(length 10.16)
+					(name "LIGHTING_BUS_HI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 44.45 -15.24 180)
+					(length 10.16)
+					(name "AIRCRAFT_GROUND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 44.45 -5.08 180)
+					(length 10.16)
+					(name "AIRCRAFT_POWER_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 44.45 -127 180)
+					(length 10.16)
+					(name "USB_DATA_LO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 44.45 -180.34 180)
+					(length 10.16)
+					(name "TIME_MARK_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -50.8 180)
+					(length 10.16)
+					(name "ARINC_429_IN_1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -53.34 180)
+					(length 10.16)
+					(name "ARINC_429_IN_1B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -88.9 180)
+					(length 10.16)
+					(name "RS-232_IN_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -80.01 180)
+					(length 10.16)
+					(name "RS-232_IN_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -71.12 180)
+					(length 10.16)
+					(name "RS-232_IN_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -151.13 180)
+					(length 10.16)
+					(name "ALTITUDE_A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -158.75 180)
+					(length 10.16)
+					(name "ALTITUDE_B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -166.37 180)
+					(length 10.16)
+					(name "ALTITUDE_C2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
 					(at 44.45 -102.87 180)
 					(length 10.16)
 					(name "EXTERNAL_IDENT_SELECT"
@@ -1556,16 +1676,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -107.95 180)
+					(at 44.45 -26.67 180)
 					(length 10.16)
-					(name "SQUAT_SWITCH"
+					(name "POWER_CONTROL"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_57"
+					(number "P3251_38"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1573,17 +1693,17 @@
 						)
 					)
 				)
-				(pin input line
-					(at 44.45 -110.49 180)
+				(pin power_out line
+					(at 44.45 -20.32 180)
 					(length 10.16)
-					(name "AIR_DATA_SELECT"
+					(name "SWITCHED_POWER_OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_58"
+					(number "P3251_39"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1591,17 +1711,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 44.45 -113.03 180)
+				(pin passive line
+					(at 44.45 -46.99 180)
 					(length 10.16)
-					(name "DISCRETE_1"
+					(name "LIGHTING_BUS_LO"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_15"
+					(number "P3251_40"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1609,17 +1729,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 44.45 -115.57 180)
+				(pin passive line
+					(at 44.45 -17.78 180)
 					(length 10.16)
-					(name "DISCRETE_2"
+					(name "AIRCRAFT_GROUND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_16"
+					(number "P3251_41"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1627,71 +1747,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 44.45 -118.11 180)
+				(pin power_in line
+					(at 44.45 -7.62 180)
 					(length 10.16)
-					(name "DISCRETE_11"
+					(name "AIRCRAFT_POWER_1"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 44.45 -120.65 180)
-					(length 10.16)
-					(name "DISCRETE_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 44.45 -124.46 180)
-					(length 10.16)
-					(name "USB_DATA_HI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 44.45 -127 180)
-					(length 10.16)
-					(name "USB_DATA_LO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_24"
+					(number "P3251_42"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1772,34 +1838,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -142.24 180)
+					(at 44.45 -55.88 180)
 					(length 10.16)
-					(name "TEMP_PROBE_IN"
+					(name "ARINC_429_IN_2A"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 44.45 -144.78 180)
-					(length 10.16)
-					(name "TEMP_PROBE_OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P325125"
+					(number "P3251_48"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1808,16 +1856,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -148.59 180)
+					(at 44.45 -58.42 180)
 					(length 10.16)
-					(name "ALTITUDE_A1"
+					(name "ARINC_429_IN_2B"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_10"
+					(number "P3251_49"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1825,17 +1873,53 @@
 						)
 					)
 				)
-				(pin input line
-					(at 44.45 -151.13 180)
+				(pin passive line
+					(at 44.45 -91.44 180)
 					(length 10.16)
-					(name "ALTITUDE_A2"
+					(name "RS-232_GND_3"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_32"
+					(number "P3251_50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 44.45 -82.55 180)
+					(length 10.16)
+					(name "RS-232_GND_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 44.45 -73.66 180)
+					(length 10.16)
+					(name "RS-232_GND_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_52"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1862,42 +1946,6 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -156.21 180)
-					(length 10.16)
-					(name "ALTITUDE_B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -158.75 180)
-					(length 10.16)
-					(name "ALTITUDE_B2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
 					(at 44.45 -161.29 180)
 					(length 10.16)
 					(name "ALTITUDE_B4"
@@ -1908,42 +1956,6 @@
 						)
 					)
 					(number "P3251_54"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -163.83 180)
-					(length 10.16)
-					(name "ALTITUDE_C1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 44.45 -166.37 180)
-					(length 10.16)
-					(name "ALTITUDE_C2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_34"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1969,24 +1981,6 @@
 						)
 					)
 				)
-				(pin input line
-					(at 44.45 -171.45 180)
-					(length 10.16)
-					(name "ALTITUDE_D4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin passive line
 					(at 44.45 -173.99 180)
 					(length 10.16)
@@ -2005,53 +1999,17 @@
 						)
 					)
 				)
-				(pin output line
-					(at 44.45 -177.8 180)
+				(pin input line
+					(at 44.45 -107.95 180)
 					(length 10.16)
-					(name "TIME_MARK_A"
+					(name "SQUAT_SWITCH"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3251_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 44.45 -180.34 180)
-					(length 10.16)
-					(name "TIME_MARK_B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3251_26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 44.45 -185.42 180)
-					(length 10.16)
-					(name "RS-232_OUT_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3252_5"
+					(number "P3251_57"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2060,16 +2018,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -187.96 180)
+					(at 44.45 -110.49 180)
 					(length 10.16)
-					(name "RS-232_IN_4"
+					(name "AIR_DATA_SELECT"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3252_10"
+					(number "P3251_58"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2077,17 +2035,17 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 44.45 -190.5 180)
+				(pin input line
+					(at 44.45 -29.21 180)
 					(length 10.16)
-					(name "RS-232_GND_4"
+					(name "POWER_CONFIG"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3252_15"
+					(number "P3251_59"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2095,17 +2053,53 @@
 						)
 					)
 				)
-				(pin output line
-					(at 44.45 -194.31 180)
+				(pin input line
+					(at 44.45 -22.86 180)
 					(length 10.16)
-					(name "ETHERNET_OUT_1A"
+					(name "GPS_KEEP_ALIVE"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3252_6"
+					(number "P3251_60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 44.45 -10.16 180)
+					(length 10.16)
+					(name "AIRCRAFT_POWER_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 44.45 -12.7 180)
+					(length 10.16)
+					(name "AIRCRAFT_POWER_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3251_62"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2132,24 +2126,6 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -199.39 180)
-					(length 10.16)
-					(name "ETHERNET_IN_1A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3252_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
 					(at 44.45 -201.93 180)
 					(length 10.16)
 					(name "ETHERNET_IN_1B"
@@ -2160,24 +2136,6 @@
 						)
 					)
 					(number "P3252_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 44.45 -205.74 180)
-					(length 10.16)
-					(name "ETHERNET_OUT_2A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "P3252_8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2204,6 +2162,96 @@
 					)
 				)
 				(pin input line
+					(at 44.45 -213.36 180)
+					(length 10.16)
+					(name "ETHERNET_IN_2B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3252_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 44.45 -185.42 180)
+					(length 10.16)
+					(name "RS-232_OUT_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3252_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 44.45 -194.31 180)
+					(length 10.16)
+					(name "ETHERNET_OUT_1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3252_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 44.45 -199.39 180)
+					(length 10.16)
+					(name "ETHERNET_IN_1A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3252_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 44.45 -205.74 180)
+					(length 10.16)
+					(name "ETHERNET_OUT_2A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P3252_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
 					(at 44.45 -210.82 180)
 					(length 10.16)
 					(name "ETHERNET_IN_2A"
@@ -2222,16 +2270,16 @@
 					)
 				)
 				(pin input line
-					(at 44.45 -213.36 180)
+					(at 44.45 -187.96 180)
 					(length 10.16)
-					(name "ETHERNET_IN_2B"
+					(name "RS-232_IN_4"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P3252_4"
+					(number "P3252_10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2275,17 +2323,35 @@
 						)
 					)
 				)
-				(pin input line
-					(at 44.45 -224.79 180)
+				(pin passive line
+					(at 44.45 -190.5 180)
 					(length 10.16)
-					(name "XPDR_ANT"
+					(name "RS-232_GND_4"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "ANT"
+					(number "P3252_15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 44.45 -144.78 180)
+					(length 10.16)
+					(name "TEMP_PROBE_OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "P325125"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2297,7 +2363,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GNDS"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -2308,17 +2374,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GNDS"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2327,38 +2399,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GNDS_0_1"
@@ -2379,7 +2459,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2398,7 +2478,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Consider connecting USB pigtail to GTX 345"
+	(text "Only power currently connected"
 		(exclude_from_sim no)
 		(at 138.684 158.242 0)
 		(effects
@@ -2408,9 +2488,20 @@
 		)
 		(uuid "065d4003-6f69-43f7-8409-5050fcc04594")
 	)
-	(text "Traffic & Weather Out\nfor GDU460\nConnext Fmt 4\nPage 24-35"
+	(text "From GDU\nTransponder Control & ADS-B\nHSDB: Display 1; Present: Yes\nGPS 1 SRC: GIA/GPS 1\nAxis B-25, C-17"
 		(exclude_from_sim no)
-		(at 117.094 102.616 0)
+		(at 115.062 219.964 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a268ca82-fb04-45bc-a872-358c435c0bf8")
+	)
+	(text "From GPS175\nADS-B+ FMT 2\nGPS 10-5, 11-16"
+		(exclude_from_sim no)
+		(at 117.348 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2419,18 +2510,7 @@
 		)
 		(uuid "ab3b75a1-1ef3-49bb-b4e3-c0884c5b0610")
 	)
-	(text "To GPS 175\nA ADS-B+ Position Data to Transponder\nB Traffic/Weather to GPS 175\nGTN/GTS Enable\nPage 24-35"
-		(exclude_from_sim no)
-		(at 102.616 220.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "deed75b9-b0bc-4740-9211-b90928269d6b")
-	)
-	(text "AirData needed for ADS-B\nTransmitting & Mode-S\nFrom GSU25\nXpdr Fmt 1\nPage 24-35"
+	(text "From GSU25\nAirData needed for ADS-B\nTransmitting & Mode-S\nXpdr Fmt 1\nAxis B-25"
 		(exclude_from_sim no)
 		(at 116.332 91.44 0)
 		(effects
@@ -2479,13 +2559,23 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 101.6) (xy 92.71 101.6)
+			(xy 68.58 101.6) (xy 92.71 101.6)
 		)
 		(stroke
 			(width 0)
 			(type dash)
 		)
 		(uuid "012cf0f5-35e8-4481-84ee-a89402403462")
+	)
+	(wire
+		(pts
+			(xy 68.58 220.98) (xy 85.09 220.98)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "07e7c1e8-5a92-45c3-9a61-282401b3e37a")
 	)
 	(wire
 		(pts
@@ -2509,16 +2599,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 217.17) (xy 74.93 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0caf059d-ee35-4df8-85fa-8de0b088db5e")
-	)
-	(wire
-		(pts
 			(xy 66.04 95.25) (xy 92.71 95.25)
 		)
 		(stroke
@@ -2526,6 +2606,16 @@
 			(type default)
 		)
 		(uuid "18b5e668-e8a5-42b9-8f29-dcd68fcfb3cc")
+	)
+	(wire
+		(pts
+			(xy 66.04 219.71) (xy 85.09 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ea8922f-b1cc-4111-bff9-ac9b808b8486")
 	)
 	(wire
 		(pts
@@ -2539,6 +2629,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 217.17) (xy 85.09 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34147091-f7eb-4fd3-a2b8-dcea14c62087")
+	)
+	(wire
+		(pts
 			(xy 68.58 33.02) (xy 77.47 33.02)
 		)
 		(stroke
@@ -2546,16 +2646,6 @@
 			(type default)
 		)
 		(uuid "3635ef85-4ae2-4e81-a69e-1939aed5d077")
-	)
-	(wire
-		(pts
-			(xy 66.04 220.98) (xy 74.93 220.98)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "37b64af9-4feb-4c37-b8f4-30779639d1ec")
 	)
 	(wire
 		(pts
@@ -2586,16 +2676,6 @@
 			(type default)
 		)
 		(uuid "452b27ea-2a41-46d0-a156-ced9051ae402")
-	)
-	(wire
-		(pts
-			(xy 66.04 212.09) (xy 74.93 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46791d3d-44fe-4c2e-b338-24750d1cc4cc")
 	)
 	(wire
 		(pts
@@ -2676,6 +2756,16 @@
 			(type default)
 		)
 		(uuid "7414d8b1-ddf5-4d95-b628-8f25679389f3")
+	)
+	(wire
+		(pts
+			(xy 66.04 214.63) (xy 85.09 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78056cc4-4166-4b13-b261-4e0bcbea9fcc")
 	)
 	(wire
 		(pts
@@ -2879,16 +2969,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 219.71) (xy 74.93 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aee6af5b-792c-4513-a698-bd26fdae872a")
-	)
-	(wire
-		(pts
 			(xy 118.11 147.32) (xy 118.11 143.51)
 		)
 		(stroke
@@ -2899,6 +2979,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 212.09) (xy 85.09 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b41b92c4-c961-4da6-9361-63c1fa624df7")
+	)
+	(wire
+		(pts
 			(xy 118.11 143.51) (xy 158.75 143.51)
 		)
 		(stroke
@@ -2906,16 +2996,6 @@
 			(type default)
 		)
 		(uuid "b7801335-0040-47f8-b83d-d89cee31d72d")
-	)
-	(wire
-		(pts
-			(xy 66.04 210.82) (xy 74.93 210.82)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "b87ee515-75ae-4fba-bb5f-8cbf910d4030")
 	)
 	(wire
 		(pts
@@ -3019,7 +3099,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 92.71) (xy 92.71 92.71)
+			(xy 68.58 92.71) (xy 92.71 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3059,16 +3139,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 214.63) (xy 74.93 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6cf9236-6da1-4737-b3d1-12458f381e8e")
-	)
-	(wire
-		(pts
 			(xy 66.04 27.94) (xy 68.58 27.94)
 		)
 		(stroke
@@ -3096,6 +3166,36 @@
 			(justify left bottom)
 		)
 		(uuid "13f3176e-7bc8-425d-9dbe-31f1fc7a0b13")
+	)
+	(label "Orange{slash}White"
+		(at 66.04 214.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "391e8877-29ce-4c3c-98c8-cc60f3ada1c5")
+	)
+	(label "White{slash}Blue"
+		(at 66.04 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b74a6d0-544d-4c53-a3d2-634ea7b6fe49")
+	)
+	(label "Blue{slash}White"
+		(at 66.04 219.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9536a1a9-8b6d-43ac-af09-e66d691cf978")
 	)
 	(label "White{slash}Orange"
 		(at 66.04 95.25 0)
@@ -3126,6 +3226,16 @@
 			(justify left bottom)
 		)
 		(uuid "af19829a-9b9a-4ce6-a1db-5eedbf5df907")
+	)
+	(label "White{slash}Orange"
+		(at 66.04 212.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4d5f76d-9614-4383-8ef0-cfb9ff34a84f")
 	)
 	(label "White"
 		(at 66.04 100.33 0)
@@ -3160,7 +3270,7 @@
 	)
 	(hierarchical_label "ADSB_ETHERNET_OUT_1B"
 		(shape output)
-		(at 74.93 214.63 0)
+		(at 85.09 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3204,7 +3314,7 @@
 	)
 	(hierarchical_label "ADSB_ETHERNET_IN_1B"
 		(shape input)
-		(at 74.93 219.71 0)
+		(at 85.09 219.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3292,7 +3402,7 @@
 	)
 	(hierarchical_label "ADSB_ETHERNET_IN_1A"
 		(shape input)
-		(at 74.93 217.17 0)
+		(at 85.09 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3314,7 +3424,7 @@
 	)
 	(hierarchical_label "ADSB_ETHERNET_OUT_1A"
 		(shape output)
-		(at 74.93 212.09 0)
+		(at 85.09 212.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3327,13 +3437,17 @@
 		(lib_id "Connector:USB_B")
 		(at 109.22 134.62 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "02189a06-6bbf-4907-9ffd-07e2e25776ff")
 		(property "Reference" "MALE_USB"
 			(at 109.728 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3342,38 +3456,46 @@
 		)
 		(property "Value" "USB_B"
 			(at 109.22 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 113.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 113.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "USB Type B connector"
 			(at 109.22 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "5"
@@ -3404,14 +3526,18 @@
 		(lib_id "Device:Antenna")
 		(at 80.01 242.57 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e66ee66-348b-4de7-b064-a7d76f89d27c")
 		(property "Reference" "XPDR_ANT"
 			(at 83.82 242.57 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3421,34 +3547,42 @@
 		)
 		(property "Value" "Antenna"
 			(at 83.82 243.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 80.01 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 80.01 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 80.01 242.57 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3471,62 +3605,74 @@
 		(lib_id "power:GNDS")
 		(at 66.04 151.13 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bf81a9b-d1f7-4a50-a09e-b56eb4c58845")
 		(property "Reference" "#PWR017"
 			(at 59.69 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GNDS"
 			(at 60.96 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 66.04 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 66.04 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
 			(at 66.04 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "51a609b8-d3a9-424d-a531-f3da16555eeb")
 		)
 		(instances
-			(project ""
+			(project "electrical"
 				(path "/e8ec215a-dbe2-4eba-a577-e50a0a128049/3b1a4f6e-9608-4bfb-9e9e-83eb56f4de97"
 					(reference "#PWR017")
 					(unit 1)
@@ -3539,13 +3685,17 @@
 		(at 95.25 134.62 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "648bc664-4fef-4ac3-9da4-dbb7ccf69bdb")
 		(property "Reference" "GTX345_USB"
 			(at 95.25 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3554,38 +3704,46 @@
 		)
 		(property "Value" "USB_B"
 			(at 95.25 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 91.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 91.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "USB Type B connector"
 			(at 95.25 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "5"
@@ -3604,76 +3762,9 @@
 			(uuid "c663fa63-fd53-4624-bd89-154c9522552d")
 		)
 		(instances
-			(project ""
-				(path "/e8ec215a-dbe2-4eba-a577-e50a0a128049/3b1a4f6e-9608-4bfb-9e9e-83eb56f4de97"
-					(reference "GTX345_USB")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDS")
-		(at 66.04 210.82 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6b065dcf-36e0-41e3-b8e4-49c723839e1f")
-		(property "Reference" "#PWR047"
-			(at 59.69 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDS"
-			(at 60.96 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 66.04 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 66.04 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d6660a01-7f29-4caa-88cc-3cb55d0f0427")
-		)
-		(instances
 			(project "electrical"
 				(path "/e8ec215a-dbe2-4eba-a577-e50a0a128049/3b1a4f6e-9608-4bfb-9e9e-83eb56f4de97"
-					(reference "#PWR047")
+					(reference "GTX345_USB")
 					(unit 1)
 				)
 			)
@@ -3684,53 +3775,65 @@
 		(at 184.15 123.19 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "70036d23-4efd-4752-b9de-ade5b472e902")
 		(property "Reference" "PILOT_USB"
 			(at 172.72 121.666 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" ""
 			(at 172.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 184.15 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 184.15 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 184.15 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3755,7 +3858,7 @@
 			(uuid "5896e53a-169c-4d1f-993d-35720d0c049a")
 		)
 		(instances
-			(project ""
+			(project "electrical"
 				(path "/e8ec215a-dbe2-4eba-a577-e50a0a128049/3b1a4f6e-9608-4bfb-9e9e-83eb56f4de97"
 					(reference "PILOT_USB")
 					(unit 1)
@@ -3765,57 +3868,69 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 66.04 220.98 270)
+		(at 68.58 220.98 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0765994-f3e5-4968-9f5e-f28132564236")
 		(property "Reference" "#PWR048"
-			(at 59.69 220.98 0)
+			(at 62.23 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GNDS"
-			(at 60.96 220.98 0)
+			(at 63.5 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 220.98 0)
+			(at 68.58 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 220.98 0)
+			(at 68.58 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 66.04 220.98 0)
+			(at 68.58 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3835,21 +3950,27 @@
 		(at 87.63 49.53 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3cdcf15-17f0-436b-a4a3-6b89f55037af")
 		(property "Reference" "GTX45R_CONFIG"
 			(at 85.09 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" ""
 			(at 87.63 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3858,24 +3979,30 @@
 		)
 		(property "Footprint" ""
 			(at 87.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 87.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 87.63 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3905,57 +4032,69 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 66.04 101.6 270)
+		(at 68.58 101.6 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cade8a88-60aa-42b4-a457-3edfd3465229")
 		(property "Reference" "#PWR045"
-			(at 59.69 101.6 0)
+			(at 62.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GNDS"
-			(at 60.96 101.6 0)
+			(at 63.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 101.6 0)
+			(at 68.58 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 101.6 0)
+			(at 68.58 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 66.04 101.6 0)
+			(at 68.58 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3974,49 +4113,61 @@
 		(lib_id "flyerx:Garmin_GTX45R")
 		(at 21.59 17.78 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4023659-354f-40e0-bae6-010f233dcd35")
 		(property "Reference" "GTX345"
 			(at 38.735 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" ""
 			(at 38.735 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
 			(at 13.97 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 13.97 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 21.59 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4265,57 +4416,69 @@
 	)
 	(symbol
 		(lib_id "power:GNDS")
-		(at 66.04 92.71 270)
+		(at 68.58 92.71 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd3be878-eaf2-49b2-817c-ba55a43af1b5")
 		(property "Reference" "#PWR046"
-			(at 59.69 92.71 0)
+			(at 62.23 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GNDS"
-			(at 60.96 92.71 0)
+			(at 63.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 92.71 0)
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 92.71 0)
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
-			(at 66.04 92.71 0)
+			(at 68.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
