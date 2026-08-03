@@ -449,7 +449,7 @@
         "uuid": "e8ec215a-dbe2-4eba-a577-e50a0a128049"
       }
     ],
-    "used_designators": "CAMERA1,#PWR24-25,#PWR27,BAT_FUSE1,FLP2R1,FLP2P1,BAT2S1-2,MSTR_SW1,BAT1S1-2,GDU1,GDU460",
+    "used_designators": "CAMERA1,#PWR24-25,#PWR27,#PWR36,#PWR44,BAT_FUSE1,FLP2R1,FLP2P1,BAT2S1-2,MSTR_SW1,BAT1S1-2,GDU1,GDU460",
     "variants": []
   },
   "sheets": [
