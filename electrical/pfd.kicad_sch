@@ -6,8 +6,8 @@
 	(paper "USLetter" portrait)
 	(title_block
 		(title "PFD & ADAHRS")
-		(date "2026-08-02")
-		(rev "2.0.1")
+		(date "2026-08-06")
+		(rev "2.0.2")
 		(company "N78HR")
 	)
 	(lib_symbols
@@ -3679,6 +3679,16 @@
 		)
 		(uuid "113452cd-3ac6-4845-a670-dfaefa3a84f4")
 	)
+	(text "Unused, but backup if\nHSDB isn't usable"
+		(exclude_from_sim no)
+		(at 106.426 146.558 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3e8f000a-4294-45b9-9501-50d34ef41d02")
+	)
 	(text "To GTX 205x\nAxis C-12"
 		(exclude_from_sim no)
 		(at 95.758 196.342 0)
@@ -4395,6 +4405,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 149.86) (xy 74.93 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62d9dcc7-c485-4c19-90ab-a191eae728c3")
+	)
+	(wire
+		(pts
 			(xy 64.77 73.66) (xy 64.77 71.12)
 		)
 		(stroke
@@ -4452,6 +4472,16 @@
 			(type default)
 		)
 		(uuid "6727ac86-b195-4810-8055-93217b2e037c")
+	)
+	(wire
+		(pts
+			(xy 60.96 144.78) (xy 74.93 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "673a6c57-a138-480f-9b72-ad1da7c42919")
 	)
 	(wire
 		(pts
@@ -4835,6 +4865,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 147.32) (xy 74.93 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d80e37a-9f16-441b-a843-5bc6919147c3")
+	)
+	(wire
+		(pts
 			(xy 60.96 102.87) (xy 67.31 102.87)
 		)
 		(stroke
@@ -4892,6 +4932,16 @@
 			(type dash)
 		)
 		(uuid "b1a2c0cc-7bb0-4369-a3e3-fe68b9471f51")
+	)
+	(wire
+		(pts
+			(xy 63.5 151.13) (xy 74.93 151.13)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "b1a59103-b297-40bf-b0a6-ba669c1d2756")
 	)
 	(wire
 		(pts
@@ -5444,6 +5494,16 @@
 		(uuid "46a4ff2a-5088-4d0a-9d4a-ab9636cfa7ce")
 	)
 	(label "White{slash}Orange"
+		(at 60.96 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4dbd826b-e24c-4c57-af27-29662f1cac1d")
+	)
+	(label "White{slash}Orange"
 		(at 157.48 162.56 180)
 		(effects
 			(font
@@ -5512,6 +5572,16 @@
 			(justify right bottom)
 		)
 		(uuid "8e0f8767-bab5-46d0-8478-606b4f349ce0")
+	)
+	(label "White{slash}Blue"
+		(at 60.96 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "951eb196-3b3f-4566-983a-8db913702b5e")
 	)
 	(label "White{slash}Orange"
 		(at 60.96 111.76 0)
@@ -5792,6 +5862,16 @@
 			(justify left bottom)
 		)
 		(uuid "f46019e9-1553-4815-8e23-3c9c995f6a12")
+	)
+	(label "White"
+		(at 60.96 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f75cd595-c2f3-4349-804b-a0bafa9d4c0f")
 	)
 	(label "Blue{slash}White"
 		(at 60.96 195.58 0)
@@ -6209,6 +6289,17 @@
 		)
 		(uuid "8385a2fd-caa3-43e0-8cac-fb5940c5ce67")
 	)
+	(hierarchical_label "ADSB_SERIAL_IN"
+		(shape input)
+		(at 74.93 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84230f3c-408a-47c3-8a5d-5f6a63d13e25")
+	)
 	(hierarchical_label "COM_HSDB_RX_B"
 		(shape input)
 		(at 74.93 200.66 0)
@@ -6297,6 +6388,17 @@
 		)
 		(uuid "b6f7298b-9a7f-4c06-8c7b-ba0676ec95ab")
 	)
+	(hierarchical_label "ADSB_SERIAL_OUT"
+		(shape output)
+		(at 74.93 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c0998366-7d9f-4cf5-87db-8e4cb49431c3")
+	)
 	(hierarchical_label "NAV_HSDB_TX_B"
 		(shape output)
 		(at 74.93 172.72 0)
@@ -6373,6 +6475,17 @@
 			(justify right)
 		)
 		(uuid "f3c5241d-beef-4578-be9a-89ad841213ce")
+	)
+	(hierarchical_label "ADSB_SERIAL_GND"
+		(shape passive)
+		(at 74.93 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7eb4724-2d39-4317-8204-a5569782cb5f")
 	)
 	(symbol
 		(lib_id "power:GNDS")
@@ -8619,6 +8732,85 @@
 			(project "electrical"
 				(path "/e8ec215a-dbe2-4eba-a577-e50a0a128049/633b5331-dc3f-449e-8212-24f89753723c"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDS")
+		(at 63.5 151.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f615426b-ca89-42a4-9501-c086ea9b84ad")
+		(property "Reference" "#PWR036"
+			(at 57.15 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDS"
+			(at 58.42 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
+			(at 63.5 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38c5ce66-bc5f-4fb2-9c7e-fd0fba25e61c")
+		)
+		(instances
+			(project "electrical"
+				(path "/e8ec215a-dbe2-4eba-a577-e50a0a128049/633b5331-dc3f-449e-8212-24f89753723c"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)

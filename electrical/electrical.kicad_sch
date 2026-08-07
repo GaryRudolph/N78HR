@@ -6,12 +6,12 @@
 	(paper "B")
 	(title_block
 		(title "Electrical Overview")
-		(date "2026-08-01")
-		(rev "2.0")
+		(date "2026-08-06")
+		(rev "2.0.2")
 		(company "N78HR")
 	)
 	(lib_symbols)
-	(text_box "Canbus Order\nGTR205x\nGSU25\nGDU460\nG5\nGMC507\nGAD29\nGEA24\nGSA28 Roll\nGSA28 Pitch\nGSA28 Yaw\nGMU11"
+	(text_box "Canbus Order\nGSU25\nGDU460\nG5\nGMC507\nGAD29\nGEA24\nGSA28 Roll\nGSA28 Pitch\nGSA28 Yaw\nGMU11"
 		(exclude_from_sim no)
 		(at 43.18 234.315 0)
 		(size 19.685 27.94)
@@ -73,16 +73,6 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 55.88) (xy 304.8 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "006b0597-eec2-4501-b826-ebf366568d22")
-	)
-	(wire
-		(pts
 			(xy 43.18 167.64) (xy 58.42 167.64)
 		)
 		(stroke
@@ -93,7 +83,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 30.48) (xy 365.76 30.48)
+			(xy 356.87 24.13) (xy 365.76 24.13)
 		)
 		(stroke
 			(width 0)
@@ -143,7 +133,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 46.99) (xy 365.76 46.99)
+			(xy 356.87 40.64) (xy 365.76 40.64)
 		)
 		(stroke
 			(width 0)
@@ -170,6 +160,16 @@
 			(type default)
 		)
 		(uuid "0a279342-e63a-4731-81f1-56438452b30a")
+	)
+	(wire
+		(pts
+			(xy 220.98 44.45) (xy 309.88 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bcb2bc1-a90e-43a1-ad4f-a18b60babb59")
 	)
 	(wire
 		(pts
@@ -243,7 +243,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 35.56) (xy 365.76 35.56)
+			(xy 356.87 29.21) (xy 365.76 29.21)
 		)
 		(stroke
 			(width 0)
@@ -353,7 +353,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 44.45) (xy 365.76 44.45)
+			(xy 356.87 38.1) (xy 365.76 38.1)
 		)
 		(stroke
 			(width 0)
@@ -400,16 +400,6 @@
 			(type default)
 		)
 		(uuid "249cb58d-3758-44d7-bcc5-b81185689ab7")
-	)
-	(wire
-		(pts
-			(xy 303.53 68.58) (xy 309.88 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25531233-3bd0-4cfe-aefc-28c6d42809e5")
 	)
 	(wire
 		(pts
@@ -603,6 +593,16 @@
 	)
 	(wire
 		(pts
+			(xy 306.07 68.58) (xy 309.88 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3702249f-c3d7-4756-94f9-ee9a7b407ac8")
+	)
+	(wire
+		(pts
 			(xy 24.13 99.06) (xy 24.13 227.33)
 		)
 		(stroke
@@ -610,16 +610,6 @@
 			(type default)
 		)
 		(uuid "37cd70dd-c8c3-45a5-82db-f3555b1a1714")
-	)
-	(wire
-		(pts
-			(xy 309.88 53.34) (xy 303.53 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "386f356d-64f2-40e2-99b6-bcb10f63d86a")
 	)
 	(wire
 		(pts
@@ -650,16 +640,6 @@
 			(type default)
 		)
 		(uuid "3ae08ee4-009b-4075-86d7-eab19cb738a2")
-	)
-	(wire
-		(pts
-			(xy 304.8 66.04) (xy 309.88 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ba41bdd-314e-496d-9804-d55e782ff1cd")
 	)
 	(wire
 		(pts
@@ -713,7 +693,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 44.45) (xy 309.88 44.45)
+			(xy 220.98 38.1) (xy 309.88 38.1)
 		)
 		(stroke
 			(width 0)
@@ -760,6 +740,16 @@
 			(type default)
 		)
 		(uuid "43b849da-0e79-4b20-93ae-dfdafb70bf6c")
+	)
+	(wire
+		(pts
+			(xy 304.8 71.12) (xy 304.8 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44c3cbf1-5b78-43fd-b591-a9ed340b70da")
 	)
 	(wire
 		(pts
@@ -883,16 +873,6 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 71.12) (xy 309.88 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5598e1dc-690f-4fcd-a808-d1596ad0c92f")
-	)
-	(wire
-		(pts
 			(xy 153.67 116.84) (xy 153.67 187.96)
 		)
 		(stroke
@@ -913,7 +893,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 33.02) (xy 365.76 33.02)
+			(xy 356.87 26.67) (xy 365.76 26.67)
 		)
 		(stroke
 			(width 0)
@@ -923,7 +903,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 46.99) (xy 309.88 46.99)
+			(xy 220.98 40.64) (xy 309.88 40.64)
 		)
 		(stroke
 			(width 0)
@@ -983,6 +963,16 @@
 	)
 	(wire
 		(pts
+			(xy 306.07 55.88) (xy 306.07 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63cdb10a-d672-4004-83c4-ff98cf7311dc")
+	)
+	(wire
+		(pts
 			(xy 220.98 88.9) (xy 309.88 88.9)
 		)
 		(stroke
@@ -1010,6 +1000,16 @@
 			(type default)
 		)
 		(uuid "66831f81-d2c3-4331-ba49-1bf029a27a4b")
+	)
+	(wire
+		(pts
+			(xy 220.98 46.99) (xy 309.88 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66fa8078-cbdd-41ca-b22d-901ac827954d")
 	)
 	(wire
 		(pts
@@ -1053,13 +1053,13 @@
 	)
 	(wire
 		(pts
-			(xy 303.53 53.34) (xy 303.53 68.58)
+			(xy 307.34 58.42) (xy 309.88 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ebc5232-251d-40b1-87e7-106076614970")
+		(uuid "6aab7fb6-9ad6-445d-b1b1-799b509f6bc6")
 	)
 	(wire
 		(pts
@@ -1113,6 +1113,16 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 66.04) (xy 307.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75abdf83-f50d-4562-ae1e-766a5b8f99f4")
+	)
+	(wire
+		(pts
 			(xy 251.46 190.5) (xy 312.42 190.5)
 		)
 		(stroke
@@ -1123,7 +1133,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 35.56) (xy 309.88 35.56)
+			(xy 220.98 29.21) (xy 309.88 29.21)
 		)
 		(stroke
 			(width 0)
@@ -1213,6 +1223,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 49.53) (xy 309.88 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "875eb064-3806-4c02-bf58-95fc1cd1f5b4")
+	)
+	(wire
+		(pts
 			(xy 289.56 175.26) (xy 312.42 175.26)
 		)
 		(stroke
@@ -1293,7 +1313,17 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 41.91) (xy 309.88 41.91)
+			(xy 307.34 66.04) (xy 307.34 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "909c959d-743d-43a2-8196-e96a2224c281")
+	)
+	(wire
+		(pts
+			(xy 220.98 35.56) (xy 309.88 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1320,6 +1350,16 @@
 			(type default)
 		)
 		(uuid "98d4eb66-7a67-4b9f-9b8f-98f6da35026f")
+	)
+	(wire
+		(pts
+			(xy 304.8 53.34) (xy 309.88 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "999d5d1a-5b80-48e0-b472-d39c78c0e46a")
 	)
 	(wire
 		(pts
@@ -1513,16 +1553,6 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 55.88) (xy 304.8 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aef5bd74-3425-46ed-b7ed-d964b4e96ed5")
-	)
-	(wire
-		(pts
 			(xy 220.98 115.57) (xy 252.73 115.57)
 		)
 		(stroke
@@ -1583,6 +1613,16 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 71.12) (xy 304.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8f14507-5f11-4c22-8338-3fc70baba9d7")
+	)
+	(wire
+		(pts
 			(xy 49.53 83.82) (xy 58.42 83.82)
 		)
 		(stroke
@@ -1610,16 +1650,6 @@
 			(type default)
 		)
 		(uuid "bb98748b-4032-437d-8653-92ab2166e351")
-	)
-	(wire
-		(pts
-			(xy 309.88 50.8) (xy 302.26 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcb1fc30-3070-4d9c-bd0a-175b3f888ab8")
 	)
 	(wire
 		(pts
@@ -1713,7 +1743,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 39.37) (xy 309.88 39.37)
+			(xy 220.98 33.02) (xy 309.88 33.02)
 		)
 		(stroke
 			(width 0)
@@ -1763,7 +1793,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 30.48) (xy 309.88 30.48)
+			(xy 220.98 24.13) (xy 309.88 24.13)
 		)
 		(stroke
 			(width 0)
@@ -1853,7 +1883,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 38.1) (xy 365.76 38.1)
+			(xy 356.87 31.75) (xy 365.76 31.75)
 		)
 		(stroke
 			(width 0)
@@ -2033,13 +2063,13 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 50.8) (xy 302.26 71.12)
+			(xy 309.88 55.88) (xy 306.07 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f7cf0e04-66b8-4186-a88b-3543d5c8ba2f")
+		(uuid "f76b3671-68f4-4ce6-8ee5-b6e0a090c2ac")
 	)
 	(wire
 		(pts
@@ -2093,7 +2123,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 33.02) (xy 309.88 33.02)
+			(xy 220.98 26.67) (xy 309.88 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2257,7 +2287,7 @@
 	)
 	(global_label "GTX345_BAK_PWR"
 		(shape input)
-		(at 365.76 33.02 0)
+		(at 365.76 26.67 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2267,7 +2297,7 @@
 		)
 		(uuid "6753d362-8e7f-495a-8a8d-94fa23f51475")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 385.376 33.02 0)
+			(at 385.376 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2497,7 +2527,7 @@
 	)
 	(global_label "LIGHTS_HI"
 		(shape input)
-		(at 365.76 38.1 0)
+		(at 365.76 31.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2507,7 +2537,7 @@
 		)
 		(uuid "806052fd-e047-4faa-87e5-5c08e0528d38")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 378.0586 38.1 0)
+			(at 378.0586 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2641,7 +2671,7 @@
 	)
 	(global_label "GTX345_PWR"
 		(shape input)
-		(at 365.76 30.48 0)
+		(at 365.76 24.13 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2651,7 +2681,7 @@
 		)
 		(uuid "910a3bdc-24a6-4ff2-8006-689583b272fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 380.7798 30.48 0)
+			(at 380.7798 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2713,7 +2743,7 @@
 	)
 	(global_label "PILOT_USB_GND"
 		(shape passive)
-		(at 365.76 46.99 0)
+		(at 365.76 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2723,7 +2753,7 @@
 		)
 		(uuid "987961b8-b4e6-4d05-9057-6b253e780c35")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 382.4506 46.99 0)
+			(at 382.4506 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2977,7 +3007,7 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 365.76 35.56 0)
+		(at 365.76 29.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2987,7 +3017,7 @@
 		)
 		(uuid "c674c618-9b68-4a5b-8d04-b202fae6fc90")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 371.5044 35.56 0)
+			(at 371.5044 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3169,7 +3199,7 @@
 	)
 	(global_label "PILOT_USB_PWR"
 		(shape input)
-		(at 365.76 44.45 0)
+		(at 365.76 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3179,7 +3209,7 @@
 		)
 		(uuid "ef3d9aad-e4cf-44e2-ac71-0a333c4ce2ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 383.6828 44.45 0)
+			(at 383.6828 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,8 +3968,8 @@
 		)
 	)
 	(sheet
-		(at 309.88 29.21)
-		(size 46.99 27.94)
+		(at 309.88 22.86)
+		(size 46.99 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3954,7 +3984,7 @@
 		)
 		(uuid "3b1a4f6e-9608-4bfb-9e9e-83eb56f4de97")
 		(property "Sheetname" "Transponder"
-			(at 309.88 28.4984 0)
+			(at 309.88 22.1484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3965,7 +3995,7 @@
 			)
 		)
 		(property "Sheetfile" "transponder.kicad_sch"
-			(at 309.88 57.7346 0)
+			(at 309.88 60.2746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3976,7 +4006,7 @@
 			)
 		)
 		(pin "AIRDATA_SERIAL_OUT" output
-			(at 309.88 33.02 180)
+			(at 309.88 26.67 180)
 			(uuid "92ba4770-85cf-4771-a4ea-035bca1aaef6")
 			(effects
 				(font
@@ -3986,7 +4016,7 @@
 			)
 		)
 		(pin "AIRDATA_SERIAL_IN" input
-			(at 309.88 30.48 180)
+			(at 309.88 24.13 180)
 			(uuid "35155b6c-332f-419b-be18-cab3b07cffbb")
 			(effects
 				(font
@@ -3996,7 +4026,7 @@
 			)
 		)
 		(pin "AIRDATA_SERIAL_GND" passive
-			(at 309.88 35.56 180)
+			(at 309.88 29.21 180)
 			(uuid "03bde561-538c-4113-b044-5ed704f03108")
 			(effects
 				(font
@@ -4006,7 +4036,7 @@
 			)
 		)
 		(pin "ADSB_SERIAL_OUT" output
-			(at 309.88 53.34 180)
+			(at 309.88 46.99 180)
 			(uuid "59c135ad-6ea8-4b41-af3f-4f4eb3115096")
 			(effects
 				(font
@@ -4016,7 +4046,7 @@
 			)
 		)
 		(pin "ADSB_SERIAL_IN" input
-			(at 309.88 50.8 180)
+			(at 309.88 44.45 180)
 			(uuid "64d07f45-8399-47d4-85ea-673296168671")
 			(effects
 				(font
@@ -4026,7 +4056,7 @@
 			)
 		)
 		(pin "ADSB_ETHERNET_OUT_1A" output
-			(at 309.88 44.45 180)
+			(at 309.88 38.1 180)
 			(uuid "4ac08b74-7e67-401f-a0ae-ac8a9964b28c")
 			(effects
 				(font
@@ -4036,7 +4066,7 @@
 			)
 		)
 		(pin "ADSB_ETHERNET_OUT_1B" output
-			(at 309.88 46.99 180)
+			(at 309.88 40.64 180)
 			(uuid "d616cd4c-85d9-41ae-b18e-fe193a5bca1d")
 			(effects
 				(font
@@ -4046,7 +4076,7 @@
 			)
 		)
 		(pin "ADSB_ETHERNET_IN_1A" input
-			(at 309.88 39.37 180)
+			(at 309.88 33.02 180)
 			(uuid "49b9d0df-4155-42db-a961-56204b908ae7")
 			(effects
 				(font
@@ -4056,7 +4086,7 @@
 			)
 		)
 		(pin "ADSB_ETHERNET_IN_1B" input
-			(at 309.88 41.91 180)
+			(at 309.88 35.56 180)
 			(uuid "c6fb7660-8e51-4a70-b48f-d625b916a0e6")
 			(effects
 				(font
@@ -4066,7 +4096,7 @@
 			)
 		)
 		(pin "ADSB_SERIAL_GND" passive
-			(at 309.88 55.88 180)
+			(at 309.88 49.53 180)
 			(uuid "1cd4d36c-6019-4572-8c81-bd82f39ea703")
 			(effects
 				(font
@@ -4076,7 +4106,7 @@
 			)
 		)
 		(pin "GND_BUS" input
-			(at 356.87 35.56 0)
+			(at 356.87 29.21 0)
 			(uuid "d792dc70-fb47-446d-958d-11cec099481f")
 			(effects
 				(font
@@ -4086,7 +4116,7 @@
 			)
 		)
 		(pin "GTX345_BAK_PWR" input
-			(at 356.87 33.02 0)
+			(at 356.87 26.67 0)
 			(uuid "53798ac8-36a1-47e8-a6fe-3634e40acd4c")
 			(effects
 				(font
@@ -4096,7 +4126,7 @@
 			)
 		)
 		(pin "GTX345_PWR" input
-			(at 356.87 30.48 0)
+			(at 356.87 24.13 0)
 			(uuid "b0b0abba-4ec9-4aec-bb96-2f7c550f0561")
 			(effects
 				(font
@@ -4106,7 +4136,7 @@
 			)
 		)
 		(pin "LIGHTS_HI" input
-			(at 356.87 38.1 0)
+			(at 356.87 31.75 0)
 			(uuid "f467f871-9b9d-46be-849e-551a9ac6fc6c")
 			(effects
 				(font
@@ -4116,7 +4146,7 @@
 			)
 		)
 		(pin "PILOT_USB_GND" passive
-			(at 356.87 46.99 0)
+			(at 356.87 40.64 0)
 			(uuid "1fcd3f26-8a6f-4b5d-944b-c02db1c354c6")
 			(effects
 				(font
@@ -4126,13 +4156,43 @@
 			)
 		)
 		(pin "PILOT_USB_PWR" input
-			(at 356.87 44.45 0)
+			(at 356.87 38.1 0)
 			(uuid "ceb0ae95-5e5d-4d1d-ab85-d87deae5ec58")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "ADSB2_SERIAL_GND" passive
+			(at 309.88 58.42 180)
+			(uuid "0c06c884-f40c-4abd-9f99-80bdc2ce8fbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADSB2_SERIAL_IN" input
+			(at 309.88 53.34 180)
+			(uuid "cc3254e8-5a4f-423d-99f4-9a53b06348e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADSB2_SERIAL_OUT" output
+			(at 309.88 55.88 180)
+			(uuid "00a1e15d-7dc6-4cf0-8f47-39e72f867f32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -4222,7 +4282,7 @@
 			)
 		)
 		(pin "XPDR_AIRDATA_SERIAL_GND" passive
-			(at 220.98 35.56 0)
+			(at 220.98 29.21 0)
 			(uuid "821b5fee-2a67-4cae-9dfc-7e100bad906d")
 			(effects
 				(font
@@ -4232,7 +4292,7 @@
 			)
 		)
 		(pin "XPDR_AIRDATA_SERIAL_IN" input
-			(at 220.98 33.02 0)
+			(at 220.98 26.67 0)
 			(uuid "48ccc47c-21d5-476f-893e-23f7f7275717")
 			(effects
 				(font
@@ -4272,7 +4332,7 @@
 			)
 		)
 		(pin "XPDR_AIRDATA_SERIAL_OUT" output
-			(at 220.98 30.48 0)
+			(at 220.98 24.13 0)
 			(uuid "cebfac37-2588-4ff9-b127-49361ac37a1c")
 			(effects
 				(font
@@ -4542,7 +4602,7 @@
 			)
 		)
 		(pin "GTX_HSDB_RX_A" input
-			(at 220.98 44.45 0)
+			(at 220.98 38.1 0)
 			(uuid "26b61fb0-6cda-4c81-9dff-d46a379a0dc5")
 			(effects
 				(font
@@ -4552,7 +4612,7 @@
 			)
 		)
 		(pin "GTX_HSDB_RX_B" input
-			(at 220.98 46.99 0)
+			(at 220.98 40.64 0)
 			(uuid "e8c9559d-8373-4daa-8896-ed092d3506e1")
 			(effects
 				(font
@@ -4562,7 +4622,7 @@
 			)
 		)
 		(pin "GTX_HSDB_TX_A" output
-			(at 220.98 39.37 0)
+			(at 220.98 33.02 0)
 			(uuid "3df0b413-685c-4a33-8273-8f0ab5521de7")
 			(effects
 				(font
@@ -4572,7 +4632,7 @@
 			)
 		)
 		(pin "GTX_HSDB_TX_B" output
-			(at 220.98 41.91 0)
+			(at 220.98 35.56 0)
 			(uuid "4850286b-02f8-4e60-9440-833fcf7ef433")
 			(effects
 				(font
@@ -4614,6 +4674,36 @@
 		(pin "NAV_HSDB_TX_B" output
 			(at 220.98 77.47 0)
 			(uuid "1e6b9250-b9c4-4ea3-a132-ff188b2d2a13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADSB_SERIAL_GND" passive
+			(at 220.98 49.53 0)
+			(uuid "205a6fb6-6a76-4f77-8b05-e98ec172f965")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADSB_SERIAL_IN" input
+			(at 220.98 46.99 0)
+			(uuid "f8ee8cf3-e120-40f5-ae64-f7f4d5243417")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADSB_SERIAL_OUT" output
+			(at 220.98 44.45 0)
+			(uuid "a3b36c63-427f-43be-84df-3aff3ecd137c")
 			(effects
 				(font
 					(size 1.27 1.27)
