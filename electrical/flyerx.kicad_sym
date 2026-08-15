@@ -12576,9 +12576,9 @@
 				)
 			)
 			(pin passive line
-				(at 43.18 -24.13 180)
+				(at 43.18 -8.89 180)
 				(length 10.16)
-				(name "SIGNAL_GROUND"
+				(name "POWER_GROUND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12630,9 +12630,9 @@
 				)
 			)
 			(pin passive line
-				(at 43.18 -8.89 180)
+				(at 43.18 -24.13 180)
 				(length 10.16)
-				(name "POWER_GROUND"
+				(name "SIGNAL_GROUND"
 					(effects
 						(font
 							(size 1.27 1.27)

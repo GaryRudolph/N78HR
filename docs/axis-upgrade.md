@@ -12,7 +12,7 @@
 ## Specific Changes
 1. GDU New Config Module
 2. GDU J1011 Pin 3 Bat Power to PPS Power Feed (Big Ring). Inline fuse with Switch in Lower Panel
-3. GDU J1011 Swap Pin 6 and Pin 9 RS-232 grounds
+~~3. GDU J1011 Swap Pin 6 and Pin 9 RS-232 grounds~~
 4. GDU J1101 Power Splice in Pins 11, 12; Ground Splice Pins 9, 10. 7.5A in Vertical Power
 5. GDU J1012 Remove Nav Connext Serial Pins 13, 29, 36
 8. GDU J1012 Remove Jumper between Pin 10 and 27
