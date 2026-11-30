@@ -17,10 +17,10 @@
 5. GDU J1012 Remove Nav Connext Serial Pins 13, 29, 36
 6. GDU J1012 Remove Jumper between Pin 10 and 27
 7. GDU J1012 Nav HSDB 1 Pins 3, 2, 20, 19 to GPS 175
-8. GDU J1012 TX HSDB 2 Pins 5, 4, 7, 6 to GTX 345
-9. GDU J1012 Tx HSDB 3 Pins 22, 21, 39, 38 to GTR 205x
+8. GDU J1012 Transponder HSDB 2 Pins 5, 4, 7, 6 to GTX 345
+9. GDU J1012 Comm HSDB 3 Pins 22, 21, 39, 38 to GTR 205x
 10. GPS 175 Remove Connext Pins 8, 30, 51
-11. GSP 175 Remove HSDB Transponder Pins 11, 33, 10, 32
+11. GPS 175 Remove HSDB Transponder Pins 11, 33, 10, 32
 12. GPS 175 Add HSDB 1 Pins 11, 33, 10, 32 to GDU
 13. GPS 175 Add Serial 8, 30, 51 to transponder
 14. GTX 345 Remove HSDB 1 Pins 6, 1, 7, 2
